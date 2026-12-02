@@ -1757,8 +1757,8 @@ dependencies = [
 
 [[package]]
 name = "magecommand"
-version = "0.29.0"
-source = "git+https://github.com/cresset-tools/magequery?rev=cabe1eede86528540f8f646e8702b394f37b6799#cabe1eede86528540f8f646e8702b394f37b6799"
+version = "0.31.0"
+source = "git+https://github.com/cresset-tools/magequery?rev=c6f9fa179f318e4ef897dcee799d4138545cbdc9#c6f9fa179f318e4ef897dcee799d4138545cbdc9"
 dependencies = [
  "anstyle",
  "anyhow",
@@ -1785,8 +1785,8 @@ dependencies = [
 
 [[package]]
 name = "magecommand-engine"
-version = "0.29.0"
-source = "git+https://github.com/cresset-tools/magequery?rev=cabe1eede86528540f8f646e8702b394f37b6799#cabe1eede86528540f8f646e8702b394f37b6799"
+version = "0.31.0"
+source = "git+https://github.com/cresset-tools/magequery?rev=c6f9fa179f318e4ef897dcee799d4138545cbdc9#c6f9fa179f318e4ef897dcee799d4138545cbdc9"
 dependencies = [
  "blake3",
  "magecommand-php",
@@ -1802,8 +1802,8 @@ dependencies = [
 
 [[package]]
 name = "magecommand-less"
-version = "0.29.0"
-source = "git+https://github.com/cresset-tools/magequery?rev=cabe1eede86528540f8f646e8702b394f37b6799#cabe1eede86528540f8f646e8702b394f37b6799"
+version = "0.31.0"
+source = "git+https://github.com/cresset-tools/magequery?rev=c6f9fa179f318e4ef897dcee799d4138545cbdc9#c6f9fa179f318e4ef897dcee799d4138545cbdc9"
 dependencies = [
  "cssparser 0.37.0",
  "fancy-regex",
@@ -1814,16 +1814,16 @@ dependencies = [
 
 [[package]]
 name = "magecommand-php"
-version = "0.29.0"
-source = "git+https://github.com/cresset-tools/magequery?rev=cabe1eede86528540f8f646e8702b394f37b6799#cabe1eede86528540f8f646e8702b394f37b6799"
+version = "0.31.0"
+source = "git+https://github.com/cresset-tools/magequery?rev=c6f9fa179f318e4ef897dcee799d4138545cbdc9#c6f9fa179f318e4ef897dcee799d4138545cbdc9"
 dependencies = [
  "memchr",
 ]
 
 [[package]]
 name = "magequery-core"
-version = "0.29.0"
-source = "git+https://github.com/cresset-tools/magequery?rev=cabe1eede86528540f8f646e8702b394f37b6799#cabe1eede86528540f8f646e8702b394f37b6799"
+version = "0.31.0"
+source = "git+https://github.com/cresset-tools/magequery?rev=c6f9fa179f318e4ef897dcee799d4138545cbdc9#c6f9fa179f318e4ef897dcee799d4138545cbdc9"
 dependencies = [
  "aes",
  "base64 0.22.1",
@@ -1837,6 +1837,7 @@ dependencies = [
  "sha1",
  "simple-rijndael",
  "thiserror 2.0.21",
+ "xxhash-rust",
 ]
 
 [[package]]
@@ -2747,7 +2748,7 @@ dependencies = [
  "quinn-udp",
  "rustc-hash",
  "rustls",
- "socket2 0.5.10",
+ "socket2 0.6.5",
  "thiserror 2.0.21",
  "tokio",
  "tracing",
@@ -2786,7 +2787,7 @@ dependencies = [
  "cfg_aliases",
  "libc",
  "once_cell",
- "socket2 0.5.10",
+ "socket2 0.6.5",
  "tracing",
  "windows-sys 0.61.2",
 ]
@@ -3433,7 +3434,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "once_cell",
  "rustix",
  "windows-sys 0.61.2",
@@ -4057,6 +4058,12 @@ dependencies = [
  "libc",
  "rustix",
 ]
+
+[[package]]
+name = "xxhash-rust"
+version = "0.8.21"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "40de123dbb523ebcc00d61ec01840ad192578afc378d859f3429caa38308fad5"
 
 [[package]]
 name = "yoke"
